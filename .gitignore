@@ -1,0 +1,29 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Variables de entorno
+.env
+.env.*
+
+# Docker
+*.log
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Pytest
+.pytest_cache/
+htmlcov/
+.coverage
